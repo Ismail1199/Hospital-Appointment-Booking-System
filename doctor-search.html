@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Doctor Search</title>
+</head>
+<body>
+
+    <h1>Search Doctors</h1>
+
+    <input type="text" id="doctor"
+           placeholder="Enter doctor specialization">
+
+    <button onclick="searchDoctor()">Search</button>
+
+    <p id="result"></p>
+
+    <script>
+        function searchDoctor() {
+            let doctor = document.getElementById("doctor").value;
+
+            document.getElementById("result").innerText =
+                "Searching for: " + doctor;
+        }
+    </script>
+
+</body>
+</html>
